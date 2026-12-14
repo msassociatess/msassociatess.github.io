@@ -84,6 +84,9 @@ p{margin:0}
 .card p{color:var(--soft);margin-top:10px}
 .card ul{list-style:none;padding:0;margin:18px 0 0;border-top:1px solid var(--line)}
 .card li{padding:9px 0 9px 22px;border-bottom:1px solid var(--line);position:relative;font-size:17px}
+.card h3 a{text-decoration:none}
+.card h3 a:hover{text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px}
+.card .more{margin-top:auto;padding-top:16px;font-weight:600;text-decoration-color:var(--gold);text-underline-offset:4px}
 .card li::before{content:"";position:absolute;left:2px;top:19px;width:8px;height:1px;background:var(--gold);box-shadow:0 3px 0 var(--gold)}
 .dark{background:var(--navy);color:#fff}
 .dark .head p,.who p{color:#cdd5e7}
@@ -131,7 +134,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--gold);outline:2px sol
 .sent pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--bg);border:1px solid var(--line);padding:12px;font:15px/1.5 "EB Garamond",serif;max-height:220px;overflow:auto;margin:10px 0}
 .sent button{font:600 16px "EB Garamond",serif;min-height:44px;padding:0 18px;border:1px solid var(--gold);background:transparent;color:var(--ink);cursor:pointer;border-radius:2px}
 footer{background:var(--deep);color:#cdd5e7;font-size:16px}
-footer .in{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) auto;gap:28px;align-items:start}
+footer .in{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) auto auto;gap:28px;align-items:start}
 footer .brand b{color:#fff}
 footer .brand span{color:#b9c4dc}
 footer .fine{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.14);padding-top:18px;font-size:15px;color:#aeb8cf}
@@ -317,6 +320,7 @@ footer nav a{display:block;padding:6px 0;text-decoration-color:var(--gold);text-
       <p>A-2102, Avisha Tower, Mugbhat X Lane, Mumbai&nbsp;400&nbsp;004</p>
       <p style="margin-top:6px"><a href="tel:+919136986593">+91 91369 86593</a> · <a href="mailto:manavsarvaiyamsa@gmail.com">manavsarvaiyamsa@gmail.com</a></p>
     </div>
+    <nav aria-label="Areas of practice"><a href="income-tax.html">Income tax</a><a href="nri-taxation.html">NRI and cross-border tax</a><a href="fema-advisory.html">FEMA and foreign investment</a><a href="gst.html">GST</a><a href="audit-assurance.html">Audit and assurance</a><a href="company-compliance.html">Company and LLP compliance</a></nav>
     <nav aria-label="Footer"><a href="#practice">Practice</a><a href="#about">About</a><a href="#resources">Resources</a><button type="button" id="open-disc">Disclaimer</button></nav>
     <p class="fine">© 2026 Manav Sarvaiya &amp; Associates, Chartered Accountants. The information on this website is general in nature and does not constitute professional advice.</p>
   </div>
@@ -332,7 +336,9 @@ footer nav a{display:block;padding:6px 0;text-decoration-color:var(--gold);text-
     ["Audit and assurance","Independent audits, reviews and certifications.",["Statutory audits","Tax audits","Limited review of quarterly results of listed entities","Certifications"]],
     ["Corporate and regulatory","Setting up and maintaining companies and LLPs, and the reporting that follows.",["Company and LLP incorporation, including with foreign shareholders","Annual ROC filings","SEBI LODR compliance support","Accounts and Schedule III financial statements"]]
   ];
-  document.getElementById('cards').innerHTML=practice.map(([t,d,l])=>`<article class="card"><h3>${t}</h3><p>${d}</p><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></article>`).join('');
+  const slugs=['income-tax','nri-taxation','fema-advisory','gst','audit-assurance','company-compliance'];
+  const labels=['More on income tax','More on NRI and cross-border tax','More on FEMA and foreign investment','More on GST','More on audit and assurance','More on company and LLP compliance'];
+  document.getElementById('cards').innerHTML=practice.map(([t,d,l],i)=>`<article class="card"><h3><a href="${slugs[i]}.html">${t}</a></h3><p>${d}</p><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul><a class="more" href="${slugs[i]}.html">${labels[i]}<span aria-hidden="true"> →</span></a></article>`).join('');
 
   const links=[
     ["Income Tax e-filing","incometax.gov.in","https://www.incometax.gov.in/iec/foportal/"],
