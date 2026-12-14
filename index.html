@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manav Sarvaiya &amp; Associates</title>
+<meta name="description" content="Manav Sarvaiya &amp; Associates, Chartered Accountants, Mumbai. Income tax, NRI and cross-border taxation, FEMA and foreign investment, GST, audit and assurance, and corporate compliance.">
+<link rel="canonical" href="https://www.msassociatess.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Manav Sarvaiya &amp; Associates, Chartered Accountants">
+<meta property="og:description" content="Chartered Accountants in South Mumbai. Income tax, NRI and cross-border taxation, FEMA, GST, audit and corporate compliance.">
+<meta property="og:url" content="https://www.msassociatess.com/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE formal and elegant: a chartered accountant's chambers, quiet and exact
+   IDEA the firm's own D3 letterhead: Cinzel wordmark, navy ink, a double gold rule under every masthead
+   PICTURE a letterhead sheet of the firm's registered particulars, laid over a South Mumbai art deco skyline at dusk
+   COLOUR navy #14274E fields, white paper, gold #B8892B rules and lit windows
+   TYPE Cinzel for the wordmark + EB Garamond for everything else
+   LAYOUT laptop: headline left, sheet right, skyline across the hero base; phone: headline, sheet, buttons */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a1429);--ink:light-dark(#14274E,#e9edf5);--soft:light-dark(#3b4867,#b8c2d8);--line:light-dark(#d8dde8,#22335a);--card:light-dark(#ffffff,#101e3d);--navy:#14274E;--deep:#0d1a36;--gold:#B8892B;--gold2:#D9B25A}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:96px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 "EB Garamond",Garamond,"Times New Roman",serif;overflow-x:clip}
+body.lock{overflow:hidden}
+a{color:inherit}
+img,svg{max-width:100%}
+h1,h2,h3{font-weight:500;line-height:1.08;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,3.4vw,44px)}
+h3{font-size:23px;font-weight:600;line-height:1.2}
+p{margin:0}
+.band{padding-block:clamp(48px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:1240px;margin-inline:auto}
+.scroll{overflow-x:auto}
+.cz{font-family:Cinzel,"Trajan Pro",serif}
+:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 24px;border-radius:2px;font:600 17px/1 "EB Garamond",serif;text-decoration:none;cursor:pointer;border:1px solid transparent;white-space:nowrap}
+.btn.gold{background:var(--gold);color:var(--deep)}
+.btn.gold:hover{background:var(--gold2)}
+.btn.ghost{border-color:rgba(255,255,255,.55);color:#fff;background:transparent}
+.btn.ghost:hover{background:rgba(255,255,255,.08)}
+.btn.navy{background:light-dark(var(--navy),var(--gold));color:light-dark(#fff,var(--deep))}
+/* header */
+.top{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:3px double var(--gold)}
+.top .in{display:flex;align-items:center;gap:24px;padding:14px max(5vw,16px);max-width:none}
+.brand{display:flex;flex-direction:column;text-decoration:none;line-height:1.15;flex:none}
+.brand b{font-family:Cinzel,serif;font-weight:600;font-size:19px;letter-spacing:.06em}
+.brand span{font-family:Cinzel,serif;font-size:12px;letter-spacing:.2em;color:var(--soft);margin-top:3px}
+.nav{display:flex;gap:6px;margin-left:auto}
+.nav a{flex:none;padding:10px 12px;text-decoration:none;font-size:18px;border-radius:2px}
+.nav a:hover{background:color-mix(in srgb,var(--gold) 14%,transparent)}
+/* hero */
+.hero{position:relative;background:var(--navy);color:#fff;padding-bottom:clamp(150px,15vw,230px);overflow:hidden}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);grid-template-areas:"copy sheet" "cta sheet";column-gap:clamp(32px,5vw,80px);align-items:start;position:relative;z-index:2}
+.copy{grid-area:copy;padding-top:clamp(8px,2vw,28px)}
+.copy h1{font-size:clamp(36px,4.5vw,54px);line-height:1.06}
+.copy p{margin-top:22px;max-width:36em;color:#cdd5e7;font-size:19px}
+.cta{grid-area:cta;display:flex;flex-wrap:wrap;gap:12px;margin-top:30px;align-self:start}
+.sheet{grid-area:sheet;position:relative;margin:0 20px 20px 0;justify-self:end;width:min(calc(100% - 20px),500px)}
+.sheet::before{content:"";position:absolute;inset:0;background:#dfe4ee;transform:translate(10px,10px);box-shadow:10px 10px 0 rgba(4,10,26,.35);border-radius:1px}
+.paper{position:relative;background:#fff;color:var(--navy);padding:30px 32px 26px;border-radius:1px}
+.paper .pn{font-family:Cinzel,serif;font-weight:600;font-size:clamp(16px,1.7vw,20px);letter-spacing:.05em;line-height:1.2}
+.paper .ps{font-family:Cinzel,serif;font-size:12px;letter-spacing:.22em;margin-top:4px}
+.rule2{height:5px;border-top:1px solid var(--gold);border-bottom:1px solid var(--gold);margin:16px 0 18px}
+.parts{display:grid;grid-template-columns:auto minmax(0,1fr);gap:9px 18px;margin:0;font-size:17px}
+.parts dt{color:#4a5675}
+.parts dd{margin:0;font-weight:600;text-align:right}
+.paper .pa{margin-top:20px;padding-top:12px;border-top:1px solid #e3e7ef;font-size:15px;color:#4a5675}
+.sky{position:absolute;left:0;right:0;bottom:0;width:100%;height:clamp(130px,14vw,210px);z-index:1}
+.win{opacity:0;animation:lit .9s ease-out forwards}
+@keyframes lit{to{opacity:.9}}
+/* sections */
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 56px;align-items:end;margin-bottom:40px}
+.head p{color:var(--soft)}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);padding:28px 28px 24px;border-radius:2px;display:flex;flex-direction:column}
+.card p{color:var(--soft);margin-top:10px}
+.card ul{list-style:none;padding:0;margin:18px 0 0;border-top:1px solid var(--line)}
+.card li{padding:9px 0 9px 22px;border-bottom:1px solid var(--line);position:relative;font-size:17px}
+.card li::before{content:"";position:absolute;left:2px;top:19px;width:8px;height:1px;background:var(--gold);box-shadow:0 3px 0 var(--gold)}
+.dark{background:var(--navy);color:#fff}
+.dark .head p,.who p{color:#cdd5e7}
+.who{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:3px double var(--gold)}
+.who div{padding:26px 24px 8px 0}
+.who div+div{padding-left:24px;border-left:1px solid rgba(255,255,255,.16)}
+.who h3{font-size:22px;margin-bottom:10px}
+.about{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,5vw,80px);align-items:start}
+.about h3{font-size:26px;margin:26px 0 14px}
+.about p+p{margin-top:14px}
+.about .lead{color:var(--soft)}
+.facts{border-top:3px double var(--gold);margin:0;padding-top:6px}
+.facts div{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid var(--line)}
+.facts dt{color:var(--soft)}
+.facts dd{margin:0;font-weight:600;text-align:right}
+.route{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;position:relative}
+.route::before{content:"";position:absolute;left:11px;right:11px;top:11px;height:3px;background:var(--navy)}
+:root[data-theme=dark] .route::before{background:var(--gold)}
+.route li{position:relative;padding-top:44px}
+.route li::before{content:"";position:absolute;left:0;top:0;width:25px;height:25px;border-radius:50%;background:var(--bg);border:3px solid var(--gold);box-sizing:border-box}
+.route p{color:var(--soft);margin-top:8px}
+.links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.links a{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:18px 22px;border:1px solid var(--line);background:var(--card);text-decoration:none;border-radius:2px;min-height:76px}
+.links a:hover{border-color:var(--gold)}
+.links b{display:block;font-weight:600;font-size:19px}
+.links small{display:block;color:var(--soft);font-size:15px}
+.links i{font-style:normal;color:var(--gold);font-size:20px;flex:none}
+.contact{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,5vw,80px);align-items:start}
+.contact .intro{color:#cdd5e7;margin-top:16px}
+.det{margin:28px 0 0;border-top:3px double var(--gold)}
+.det div{padding:14px 0;border-bottom:1px solid rgba(255,255,255,.16)}
+.det dt{font-size:15px;color:#b9c4dc}
+.det dd{margin:2px 0 0;font-size:19px}
+.det a{text-decoration-color:var(--gold);text-underline-offset:4px}
+.form{background:var(--card);color:var(--ink);padding:clamp(22px,3vw,36px);border-radius:2px}
+.form h3{margin-bottom:6px}
+.form .note{color:var(--soft);font-size:16px;margin-bottom:18px}
+.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+label{display:block;font-size:16px;font-weight:600;margin:14px 0 6px}
+input,select,textarea{width:100%;font:16px/1.4 "EB Garamond",Georgia,serif;font-size:17px;color:var(--ink);background:var(--bg);border:1px solid light-dark(#b9c1d1,#3a4b74);border-radius:2px;padding:11px 12px;min-height:46px}
+textarea{min-height:120px;resize:vertical}
+input:focus,select:focus,textarea:focus{border-color:var(--gold);outline:2px solid color-mix(in srgb,var(--gold) 40%,transparent);outline-offset:0}
+.form .btn{margin-top:20px;width:100%}
+.sent{margin-top:18px;border-top:3px double var(--gold);padding-top:14px}
+.sent pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--bg);border:1px solid var(--line);padding:12px;font:15px/1.5 "EB Garamond",serif;max-height:220px;overflow:auto;margin:10px 0}
+.sent button{font:600 16px "EB Garamond",serif;min-height:44px;padding:0 18px;border:1px solid var(--gold);background:transparent;color:var(--ink);cursor:pointer;border-radius:2px}
+footer{background:var(--deep);color:#cdd5e7;font-size:16px}
+footer .in{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) auto;gap:28px;align-items:start}
+footer .brand b{color:#fff}
+footer .brand span{color:#b9c4dc}
+footer .fine{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.14);padding-top:18px;font-size:15px;color:#aeb8cf}
+footer button{background:none;border:0;color:#fff;font:inherit;text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px;cursor:pointer;padding:10px 0;min-height:44px}
+footer nav a{display:block;padding:6px 0;text-decoration-color:var(--gold);text-underline-offset:4px}
+/* disclaimer */
+.modal{position:fixed;inset:0;z-index:50;background:rgba(8,15,34,.78);display:grid;place-items:center;padding:16px}
+.modal[hidden]{display:none}
+.mbox{background:#fff;color:var(--navy);max-width:600px;width:100%;max-height:calc(100% - 8px);overflow:auto;padding:clamp(22px,4vw,40px);border-radius:2px}
+.mbox .pn{font-family:Cinzel,serif;font-weight:600;font-size:19px;letter-spacing:.05em}
+.mbox h2{font-size:28px;margin-bottom:12px}
+.mbox ol{padding-left:22px;margin:12px 0 0;font-size:17px}
+.mbox li{margin:6px 0}
+.mbtn{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.mbtn .btn.line{border-color:var(--navy);color:var(--navy);background:#fff}
+.mbtn .btn.solid{background:var(--navy);color:#fff}
+@media(max-width:960px){.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}.who{grid-template-columns:repeat(2,minmax(0,1fr))}.who div:nth-child(3){padding-left:0;border-left:0}.links{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.top .in{flex-wrap:wrap;gap:6px 16px}.top .btn{margin-left:auto}.nav{order:3;width:100%;margin-left:-12px;overflow-x:auto}.hero .in{grid-template-columns:minmax(0,1fr);grid-template-areas:"copy" "sheet" "cta"}.sheet{justify-self:start;margin-top:36px;width:min(100%,480px)}.head,.about,.contact{grid-template-columns:minmax(0,1fr)}.route{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:36px}.route::before{display:none}footer .in{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:600px){body{font-size:17px}.top .btn{display:none}.nav{margin-left:-8px;gap:0;scrollbar-width:none}.nav::-webkit-scrollbar{display:none}.nav a{padding:10px 8px;font-size:17px}.nav a.wide{display:none}.grid3,.who,.links,.row2{grid-template-columns:minmax(0,1fr)}.who div,.who div+div{padding:20px 0 4px;border-left:0}.who div+div{border-top:1px solid rgba(255,255,255,.16)}.route{grid-template-columns:minmax(0,1fr)}.route::before{display:block;left:11px;right:auto;top:12px;bottom:12px;width:3px;height:auto}.route li{padding:0 0 0 46px}.paper{padding:24px 22px 20px}.parts{font-size:16px}footer .in{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.win{animation:none;opacity:.9}}
+</style>
+</head>
+<body id="top">
+
+<div class="modal" id="disc" role="dialog" aria-modal="true" aria-labelledby="dh" hidden>
+  <div class="mbox">
+    <div id="d1">
+      <div class="pn">Manav Sarvaiya &amp; Associates</div>
+      <div class="rule2"></div>
+      <h2 id="dh">Disclaimer</h2>
+      <p>The Chartered Accountants Act, 1949 and the rules of the Institute of Chartered Accountants of India restrict Chartered Accountants from soliciting professional work. By clicking “I agree”, you confirm that:</p>
+      <ol>
+        <li>you are seeking information about Manav Sarvaiya &amp; Associates of your own accord;</li>
+        <li>there has been no advertisement, solicitation, invitation or inducement of any kind by the firm or its members;</li>
+        <li>the information on this website is general in nature and is not professional advice; and</li>
+        <li>the firm is not responsible for any action taken on the basis of this information.</li>
+      </ol>
+      <div class="mbtn"><button class="btn solid" id="agree" type="button">I agree</button><button class="btn line" id="leave" type="button">I do not agree</button></div>
+    </div>
+    <div id="d2" hidden>
+      <h2>Thank you</h2>
+      <p>You have chosen not to proceed. You may close this tab.</p>
+      <div class="mbtn"><button class="btn line" id="back" type="button">Go back to the disclaimer</button></div>
+    </div>
+  </div>
+</div>
+
+<header class="top">
+  <div class="in">
+    <a class="brand" href="#top" aria-label="Manav Sarvaiya and Associates, home"><b>Manav Sarvaiya &amp; Associates</b><span>Chartered Accountants</span></a>
+    <nav class="nav" aria-label="Sections"><a href="#practice">Practice</a><a href="#about">About</a><a class="wide" href="#approach">Approach</a><a href="#resources">Resources</a><a href="#contact">Contact</a></nav>
+    <a class="btn navy" href="#contact">Request a meeting</a>
+  </div>
+</header>
+
+<main>
+<section class="hero band" aria-labelledby="h1">
+  <div class="in">
+    <div class="copy">
+      <h1 id="h1">Tax, audit and cross-border advice for individuals, NRIs and growing businesses</h1>
+      <p>A practice of Chartered Accountants in South Mumbai, advising on Indian income tax and GST, audit and assurance, and FEMA and foreign investment matters.</p>
+    </div>
+    <figure class="sheet" aria-label="Firm particulars">
+      <div class="paper">
+        <div class="pn">Manav Sarvaiya &amp; Associates</div>
+        <div class="ps">Chartered Accountants</div>
+        <div class="rule2"></div>
+        <dl class="parts">
+          <dt>Firm registration no.</dt><dd>165895W</dd>
+          <dt>Established</dt><dd>2026</dd>
+          <dt>Proprietor</dt><dd>CA Manav Sarvaiya</dd>
+          <dt>ICAI membership no.</dt><dd>643192</dd>
+        </dl>
+        <p class="pa">A-2102, Avisha Tower, Mugbhat X Lane, Mumbai&nbsp;400&nbsp;004</p>
+      </div>
+    </figure>
+    <div class="cta"><a class="btn gold" href="#contact">Request a meeting</a><a class="btn ghost" href="#practice">Areas of practice</a></div>
+  </div>
+  <svg class="sky" id="sky" viewBox="0 0 1440 200" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
+</section>
+
+<section class="band" id="practice" aria-labelledby="ph">
+  <div class="in">
+    <div class="head"><h2 id="ph">Areas of practice</h2><p>The firm’s work falls into six areas. Each engagement is scoped in writing before work begins.</p></div>
+    <div class="grid3" id="cards"></div>
+  </div>
+</section>
+
+<section class="band dark" aria-labelledby="wh">
+  <div class="in">
+    <div class="head"><h2 id="wh">Who the practice advises</h2><p>Clients range from salaried individuals filing their first return to companies with foreign shareholders.</p></div>
+    <div class="who">
+      <div><h3>Individuals and salaried professionals</h3><p>Returns, capital gains, ESOPs and tax questions through the year.</p></div>
+      <div><h3>NRIs, OCIs and returning Indians</h3><p>Indian income, property, investments and changes in residency.</p></div>
+      <div><h3>Founders and growing businesses</h3><p>Incorporation, GST, accounts and the annual compliance calendar.</p></div>
+      <div><h3>Listed and regulated entities</h3><p>Audit, limited reviews of quarterly results and SEBI LODR reporting.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="about" aria-labelledby="ah">
+  <div class="in about">
+    <div>
+      <h2 id="ah">About the firm</h2>
+      <h3>CA Manav Sarvaiya, Proprietor</h3>
+      <p class="lead">Manav Sarvaiya is the proprietor of Manav Sarvaiya &amp; Associates. He qualified as a Chartered Accountant in 2025 and set up the firm in 2026, after completing his articleship and post-qualification work with chartered accountancy firms in Mumbai.</p>
+      <p class="lead">His practice covers Indian income tax and GST, audit and assurance including limited reviews for listed entities, and cross-border matters for NRIs and foreign investors under FEMA.</p>
+    </div>
+    <dl class="facts">
+      <div><dt>Qualification</dt><dd>B.Com, ACA</dd></div>
+      <div><dt>Qualified as a Chartered Accountant</dt><dd>2025</dd></div>
+      <div><dt>ICAI membership no.</dt><dd>643192</dd></div>
+      <div><dt>Certificate of practice</dt><dd>2026</dd></div>
+      <div><dt>Firm registration no.</dt><dd>165895W</dd></div>
+      <div><dt>Office</dt><dd>South Mumbai</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="band" id="approach" aria-labelledby="eh" style="padding-top:0">
+  <div class="in">
+    <div class="head"><h2 id="eh">How an engagement runs</h2><p>The same four stages apply to a single return or a full-year retainer.</p></div>
+    <ol class="route">
+      <li><h3>First conversation</h3><p>We go through your situation, documents and deadlines, and confirm what is needed.</p></li>
+      <li><h3>Scope in writing</h3><p>Scope, deliverables, timelines and fees are set out in an engagement letter before work begins.</p></li>
+      <li><h3>Work and review</h3><p>Computations, filings and reports are prepared, reviewed and explained to you before submission.</p></li>
+      <li><h3>Records and next dates</h3><p>You receive copies, acknowledgements and the next due dates for your file.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band" id="resources" aria-labelledby="rh" style="padding-top:0">
+  <div class="in">
+    <div class="head"><h2 id="rh">Resources</h2><p>Government and regulatory websites that clients use most often. Articles and professional updates from the firm will appear here as they are published.</p></div>
+    <div class="links" id="links"></div>
+  </div>
+</section>
+
+<section class="band dark" id="contact" aria-labelledby="ch">
+  <div class="in contact">
+    <div>
+      <h2 id="ch">Contact the office</h2>
+      <p class="intro">Write or call to arrange a meeting. Meetings are by appointment.</p>
+      <dl class="det">
+        <div><dt>Office</dt><dd>A-2102, Avisha Tower, Mugbhat X Lane, Mumbai&nbsp;400&nbsp;004</dd></div>
+        <div><dt>Telephone</dt><dd><a href="tel:+919136986593">+91 91369 86593</a></dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:manavsarvaiyamsa@gmail.com">manavsarvaiyamsa@gmail.com</a></dd></div>
+        <div><dt>WhatsApp</dt><dd><a href="https://wa.me/919136986593" rel="noopener">+91 91369 86593</a></dd></div>
+      </dl>
+    </div>
+    <form class="form" id="enq" novalidate>
+      <h3>Send an enquiry</h3>
+      <p class="note">This opens your own email app with the message ready to send. Nothing you type is stored on this website.</p>
+      <div class="row2">
+        <div><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required></div>
+        <div><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+      </div>
+      <div class="row2">
+        <div><label for="f-phone">Phone (optional)</label><input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
+        <div><label for="f-topic">Subject</label><select id="f-topic" name="topic"></select></div>
+      </div>
+      <label for="f-msg">Your question</label>
+      <textarea id="f-msg" name="msg" required></textarea>
+      <p id="f-err" role="alert" style="color:#b3261e;margin-top:10px" hidden>Please add your name, a valid email and your question.</p>
+      <button class="btn gold" type="submit">Compose email</button>
+      <div class="sent" id="sent" hidden>
+        <p>Your email app should open with this message addressed to manavsarvaiyamsa@gmail.com. If it does not, copy the text below and send it from your email.</p>
+        <pre id="sent-text"></pre>
+        <button type="button" id="copy">Copy message</button>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <div class="in">
+    <div>
+      <a class="brand" href="#top"><b>Manav Sarvaiya &amp; Associates</b><span>Chartered Accountants</span></a>
+      <p style="margin-top:14px">Firm registration no. 165895W</p>
+    </div>
+    <div>
+      <p>A-2102, Avisha Tower, Mugbhat X Lane, Mumbai&nbsp;400&nbsp;004</p>
+      <p style="margin-top:6px"><a href="tel:+919136986593">+91 91369 86593</a> · <a href="mailto:manavsarvaiyamsa@gmail.com">manavsarvaiyamsa@gmail.com</a></p>
+    </div>
+    <nav aria-label="Footer"><a href="#practice">Practice</a><a href="#about">About</a><a href="#resources">Resources</a><button type="button" id="open-disc">Disclaimer</button></nav>
+    <p class="fine">© 2026 Manav Sarvaiya &amp; Associates, Chartered Accountants. The information on this website is general in nature and does not constitute professional advice.</p>
+  </div>
+</footer>
+
+<script>
+{
+  const practice=[
+    ["Income tax","Returns, advisory and representation for individuals, HUFs, firms and companies.",["Income-tax returns and advance tax","Capital gains on shares, property and funds","TDS compliance and reconciliations","Notices, assessments and appeals"]],
+    ["NRI and cross-border tax","Indian tax obligations for people and businesses with interests in more than one country.",["Residential status reviews","Indian income, property sales and repatriation","Tax treaty (DTAA) relief","Certification for foreign remittances"]],
+    ["FEMA and foreign investment","Investment into India and overseas investment by residents, structured and reported under FEMA.",["Foreign direct investment structuring","RBI reporting for share issues and transfers","Investment rules for NRIs and OCIs","Overseas investment by Indian residents"]],
+    ["GST","Registration, periodic compliance and advisory under GST.",["Registration and amendments","Returns and input tax credit reconciliations","Classification and place of supply","Replies to notices"]],
+    ["Audit and assurance","Independent audits, reviews and certifications.",["Statutory audits","Tax audits","Limited review of quarterly results of listed entities","Certifications"]],
+    ["Corporate and regulatory","Setting up and maintaining companies and LLPs, and the reporting that follows.",["Company and LLP incorporation, including with foreign shareholders","Annual ROC filings","SEBI LODR compliance support","Accounts and Schedule III financial statements"]]
+  ];
+  document.getElementById('cards').innerHTML=practice.map(([t,d,l])=>`<article class="card"><h3>${t}</h3><p>${d}</p><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></article>`).join('');
+
+  const links=[
+    ["Income Tax e-filing","incometax.gov.in","https://www.incometax.gov.in/iec/foportal/"],
+    ["GST portal","gst.gov.in","https://www.gst.gov.in/"],
+    ["Ministry of Corporate Affairs","mca.gov.in","https://www.mca.gov.in/"],
+    ["TDS reconciliation (TRACES)","tdscpc.gov.in","https://www.tdscpc.gov.in/"],
+    ["Reserve Bank of India","rbi.org.in","https://www.rbi.org.in/"],
+    ["Securities and Exchange Board of India","sebi.gov.in","https://www.sebi.gov.in/"]
+  ];
+  document.getElementById('links').innerHTML=links.map(([n,d,u])=>`<a href="${u}" target="_blank" rel="noopener"><span><b>${n}</b><small>${d}</small></span><i aria-hidden="true">↗</i></a>`).join('');
+
+  const topics=["Income tax","NRI and cross-border tax","FEMA and foreign investment","GST","Audit and assurance","Corporate and regulatory","Something else"];
+  document.getElementById('f-topic').innerHTML=topics.map(t=>`<option>${t}</option>`).join('');
+
+  // skyline
+  let seed=20261128;
+  const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+  const f=n=>n.toFixed(1);
+  const layers=[{c:'#223c72',lo:70,hi:140,w:[44,96],win:0},{c:'#1a315f',lo:46,hi:110,w:[36,84],win:0},{c:'#0d1a36',lo:26,hi:84,w:[30,72],win:1}];
+  let svg='';
+  for(const L of layers){
+    let x=-12;
+    while(x<1452){
+      const w=L.w[0]+rnd()*(L.w[1]-L.w[0]),h=L.lo+rnd()*(L.hi-L.lo),y=200-h,k=rnd();
+      svg+=`<rect x="${f(x)}" y="${f(y)}" width="${f(w+1)}" height="${f(h)}" fill="${L.c}"/>`;
+      if(k<.34){const sw=w*.62,sh=8+rnd()*14;svg+=`<rect x="${f(x+(w-sw)/2)}" y="${f(y-sh)}" width="${f(sw)}" height="${f(sh+1)}" fill="${L.c}"/>`;if(rnd()<.5)svg+=`<rect x="${f(x+w/2-1)}" y="${f(y-sh-16)}" width="2" height="17" fill="${L.c}"/>`;}
+      else if(k<.5){svg+=`<path d="M${f(x)} ${f(y+.5)}a${f(w/2)} ${f(w/3)} 0 0 1 ${f(w)} 0z" fill="${L.c}"/>`;}
+      if(L.win){for(let wy=y+12;wy<194;wy+=13)for(let wx=x+7;wx<x+w-9;wx+=11)if(rnd()<.17)svg+=`<rect class="win" x="${f(wx)}" y="${f(wy)}" width="4" height="6" fill="#d9b25a" style="animation-delay:${(rnd()*2.2).toFixed(2)}s"/>`;}
+      x+=w+(L.win?2:rnd()*8);
+    }
+  }
+  document.getElementById('sky').innerHTML=svg;
+
+  // disclaimer
+  const m=document.getElementById('disc'),d1=document.getElementById('d1'),d2=document.getElementById('d2');
+  const agreed=()=>{try{return sessionStorage.getItem('msa-disclaimer')==='agreed'}catch(e){return false}};
+  const openD=()=>{d1.hidden=false;d2.hidden=true;m.hidden=false;document.body.classList.add('lock');document.getElementById('agree').focus()};
+  const closeD=()=>{m.hidden=true;document.body.classList.remove('lock')};
+  document.getElementById('agree').addEventListener('click',()=>{try{sessionStorage.setItem('msa-disclaimer','agreed')}catch(e){}closeD()});
+  document.getElementById('leave').addEventListener('click',()=>{d1.hidden=true;d2.hidden=false;document.getElementById('back').focus()});
+  document.getElementById('back').addEventListener('click',openD);
+  document.getElementById('open-disc').addEventListener('click',openD);
+  if(!agreed())openD();
+
+  // enquiry form
+  const form=document.getElementById('enq'),err=document.getElementById('f-err'),sent=document.getElementById('sent'),out=document.getElementById('sent-text');
+  const TO='manavsarvaiyamsa@gmail.com';
+  form.addEventListener('submit',e=>{
+    e.preventDefault();
+    const v=id=>document.getElementById(id).value.trim();
+    const name=v('f-name'),email=v('f-email'),phone=v('f-phone'),topic=v('f-topic'),msg=v('f-msg');
+    if(!name||!msg||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){err.hidden=false;return}
+    err.hidden=true;
+    const subject=`Enquiry: ${topic} (${name})`;
+    const body=`Name: ${name}\nEmail: ${email}\nPhone: ${phone||'Not given'}\nSubject: ${topic}\n\n${msg}`;
+    out.textContent=`To: ${TO}\nSubject: ${subject}\n\n${body}`;
+    sent.hidden=false;
+    try{window.location.href=`mailto:${TO}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`}catch(x){}
+  });
+  document.getElementById('copy').addEventListener('click',ev=>{
+    const b=ev.currentTarget;
+    try{navigator.clipboard.writeText(out.textContent).then(()=>{b.textContent='Copied'},()=>{b.textContent='Select the text above to copy'})}catch(x){b.textContent='Select the text above to copy'}
+  });
+}
+</script>
+</body>
+</html>
